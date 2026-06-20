@@ -1,0 +1,4 @@
+# Production profile configuration.
+spring:
+  jpa:
+    show-sql: false

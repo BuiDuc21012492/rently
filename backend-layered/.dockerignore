@@ -1,0 +1,7 @@
+# Docker build exclusions for the backend image.
+target/
+.idea/
+.vscode/
+.mvn/
+*.iml
+.env

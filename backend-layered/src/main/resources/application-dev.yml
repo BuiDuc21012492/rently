@@ -1,0 +1,4 @@
+# Development profile configuration.
+spring:
+  jpa:
+    show-sql: true
